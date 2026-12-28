@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 450" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Structure of an ESBE CRB122 radio message</title>
+<desc id="d">Start bits AA AA AA AA, sync word D3 91 D3 91, then scrambled: length 09, system 98, receiver 41, five data bytes 81 08 08 4B 35, and CRC-16 02 2F. The data bytes are command 81, register 08, value 084B which is 23.59 degrees, and check byte 35.</desc>
+<style>
+.bg{fill:#fff;stroke:#d0d7de} .ink{fill:#1f2328} .dim{fill:#59636e} .line{fill:none;stroke:#818b98;stroke-width:1.5}
+.grey{fill:#eaeef2;stroke:#afb8c1} .blue{fill:#ddf4ff;stroke:#54aeff} .orange{fill:#ffe8d1;stroke:#fb8f44} .zoom{fill:#ffe8d1;opacity:.4}
+@media (prefers-color-scheme:dark){
+.bg{fill:#0d1117;stroke:#3d444d} .ink{fill:#f0f6fc} .dim{fill:#9198a1} .line{stroke:#656c76}
+.grey{fill:#262c36;stroke:#656c76} .blue{fill:#0c2d6b;stroke:#388bfd} .orange{fill:#5a2a0c;stroke:#db6d28} .zoom{fill:#5a2a0c}
+}
+</style>
+<rect x="1" y="1" width="978" height="448" rx="12" class="bg"/>
+<path d="M592 158 L40 262 H940 L838 158 Z" class="zoom"/>
+<text x="40" y="44" class="ink" font-size="19" text-anchor="start" font-weight="600">One message on the air: 18 bytes, 1.9 ms at 76.8 kbit/s</text>
+<rect x="41.5" y="92" width="197" height="64" rx="6" class="grey"/>
+<text x="140.0" y="118" class="ink" font-size="15" text-anchor="middle" font-weight="600">Start bits</text>
+<text x="140.0" y="141" class="ink" font-size="15" text-anchor="middle" font-weight="400" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">AA AA AA AA</text>
+<rect x="241.5" y="92" width="197" height="64" rx="6" class="grey"/>
+<text x="340.0" y="118" class="ink" font-size="15" text-anchor="middle" font-weight="600">Sync word</text>
+<text x="340.0" y="141" class="ink" font-size="15" text-anchor="middle" font-weight="400" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">D3 91 D3 91</text>
+<rect x="441.5" y="92" width="47" height="64" rx="6" class="blue"/>
+<text x="465.0" y="118" class="ink" font-size="14" text-anchor="middle" font-weight="600">Len</text>
+<text x="465.0" y="141" class="ink" font-size="15" text-anchor="middle" font-weight="400" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">09</text>
+<rect x="491.5" y="92" width="47" height="64" rx="6" class="blue"/>
+<text x="515.0" y="118" class="ink" font-size="14" text-anchor="middle" font-weight="600">Sys</text>
+<text x="515.0" y="141" class="ink" font-size="15" text-anchor="middle" font-weight="400" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">98</text>
+<rect x="541.5" y="92" width="47" height="64" rx="6" class="blue"/>
+<text x="565.0" y="118" class="ink" font-size="14" text-anchor="middle" font-weight="600">To</text>
+<text x="565.0" y="141" class="ink" font-size="15" text-anchor="middle" font-weight="400" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">41</text>
+<rect x="591.5" y="92" width="247" height="64" rx="6" class="orange"/>
+<text x="715.0" y="118" class="ink" font-size="15" text-anchor="middle" font-weight="600">Data</text>
+<text x="715.0" y="141" class="ink" font-size="15" text-anchor="middle" font-weight="400" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">81 08 08 4B 35</text>
+<rect x="841.5" y="92" width="97" height="64" rx="6" class="blue"/>
+<text x="890.0" y="118" class="ink" font-size="15" text-anchor="middle" font-weight="600">CRC-16</text>
+<text x="890.0" y="141" class="ink" font-size="15" text-anchor="middle" font-weight="400" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">02 2F</text>
+<path d="M43 164 v8 H437 v-8" class="line"/>
+<text x="240.0" y="191" class="dim" font-size="14" text-anchor="middle" font-weight="400">sent as they are</text>
+<path d="M443 164 v8 H937 v-8" class="line"/>
+<text x="690.0" y="191" class="dim" font-size="14" text-anchor="middle" font-weight="400">scrambled with PN9 (CC1101 data whitening)</text>
+<rect x="41.5" y="262" width="187" height="132" rx="6" class="orange"/>
+<text x="135.0" y="290" class="ink" font-size="16" text-anchor="middle" font-weight="600">Command</text>
+<text x="135.0" y="324" class="ink" font-size="24" text-anchor="middle" font-weight="600" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">81</text>
+<text x="135.0" y="354" class="ink" font-size="15" text-anchor="middle" font-weight="400">write a</text>
+<text x="135.0" y="375" class="ink" font-size="15" text-anchor="middle" font-weight="400">new value</text>
+<rect x="231.5" y="262" width="187" height="132" rx="6" class="orange"/>
+<text x="325.0" y="290" class="ink" font-size="16" text-anchor="middle" font-weight="600">Register</text>
+<text x="325.0" y="324" class="ink" font-size="24" text-anchor="middle" font-weight="600" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">08</text>
+<text x="325.0" y="354" class="ink" font-size="15" text-anchor="middle" font-weight="400">room</text>
+<text x="325.0" y="375" class="ink" font-size="15" text-anchor="middle" font-weight="400">temperature</text>
+<rect x="421.5" y="262" width="327" height="132" rx="6" class="orange"/>
+<text x="585.0" y="290" class="ink" font-size="16" text-anchor="middle" font-weight="600">Value</text>
+<text x="585.0" y="324" class="ink" font-size="24" text-anchor="middle" font-weight="600" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">08 4B</text>
+<text x="585.0" y="354" class="ink" font-size="15" text-anchor="middle" font-weight="400">0x084B = 2123</text>
+<text x="585.0" y="375" class="ink" font-size="15" text-anchor="middle" font-weight="400">2123 / 90 = 23.59 °C</text>
+<rect x="751.5" y="262" width="187" height="132" rx="6" class="orange"/>
+<text x="845.0" y="290" class="ink" font-size="16" text-anchor="middle" font-weight="600">Check</text>
+<text x="845.0" y="324" class="ink" font-size="24" text-anchor="middle" font-weight="600" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">35</text>
+<text x="845.0" y="354" class="ink" font-size="15" text-anchor="middle" font-weight="400">all five bytes</text>
+<text x="845.0" y="375" class="ink" font-size="15" text-anchor="middle" font-weight="400">XOR to FF</text>
+<text x="40" y="426" class="dim" font-size="15" text-anchor="start" font-weight="400">The room unit (42) tells the valve unit (41) that the room is 23.59 °C. The CRC covers only the five data bytes.</text>
+</svg>

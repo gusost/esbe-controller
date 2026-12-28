@@ -1,0 +1,11 @@
+App(
+    appid="esbe_sniffer",
+    name="ESBE Sniffer",
+    apptype=FlipperAppType.EXTERNAL,
+    entry_point="esbe_sniffer_app",
+    stack_size=4 * 1024,
+    requires=["gui", "storage", "notification"],
+    fap_category="Sub-GHz",
+    fap_version="1.8",
+    fap_description="Receive-only logger for the ESBE CRB122 radio (868 MHz)",
+)

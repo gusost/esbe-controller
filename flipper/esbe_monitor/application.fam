@@ -1,0 +1,11 @@
+App(
+    appid="esbe_monitor",
+    name="ESBE Monitor",
+    apptype=FlipperAppType.EXTERNAL,
+    entry_point="esbe_monitor_app",
+    stack_size=4 * 1024,
+    requires=["gui", "storage", "notification"],
+    fap_category="Sub-GHz",
+    fap_version="2.3",
+    fap_description="Shows and sets the temperature of an ESBE CRB122 heating controller",
+)

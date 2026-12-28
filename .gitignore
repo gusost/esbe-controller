@@ -1,0 +1,16 @@
+# ufbt output
+dist/
+.vscode/
+.clang-format
+.clangd
+.editorconfig
+.ufbt/
+*.fap
+
+# recordings: other devices use 868.95 MHz too, such as heat and water meters that send their ID
+capture_*.txt
+log_*.txt
+*.sub
+
+__pycache__/
+.DS_Store

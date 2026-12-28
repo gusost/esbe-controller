@@ -1,0 +1,52 @@
+/* The CC1101 register addresses that the apps use, from TI's data sheet (SWRS061), under the names
+ * that the Flipper's own header gives them. Only for the tests: the real build uses the real header. */
+#pragma once
+
+#define CC1101_TIMEOUT 250
+#define CC1101_READ    0x80
+#define CC1101_BURST   0x40
+
+enum {
+    CC1101_FIFOTHR = 0x03,
+    CC1101_SYNC1 = 0x04,
+    CC1101_SYNC0 = 0x05,
+    CC1101_PKTLEN = 0x06,
+    CC1101_PKTCTRL1 = 0x07,
+    CC1101_PKTCTRL0 = 0x08,
+    CC1101_FSCTRL1 = 0x0B,
+    CC1101_FREQ2 = 0x0D,
+    CC1101_FREQ1 = 0x0E,
+    CC1101_FREQ0 = 0x0F,
+    CC1101_MDMCFG4 = 0x10,
+    CC1101_MDMCFG3 = 0x11,
+    CC1101_MDMCFG2 = 0x12,
+    CC1101_MDMCFG1 = 0x13,
+    CC1101_MDMCFG0 = 0x14,
+    CC1101_DEVIATN = 0x15,
+    CC1101_MCSM1 = 0x17,
+    CC1101_MCSM0 = 0x18,
+    CC1101_FOCCFG = 0x19,
+    CC1101_BSCFG = 0x1A,
+    CC1101_AGCCTRL2 = 0x1B,
+    CC1101_AGCCTRL1 = 0x1C,
+    CC1101_AGCCTRL0 = 0x1D,
+    CC1101_FREND1 = 0x21,
+    CC1101_FREND0 = 0x22,
+    CC1101_FSCAL3 = 0x23,
+    CC1101_FSCAL2 = 0x24,
+    CC1101_FSCAL1 = 0x25,
+
+    CC1101_STROBE_SFSTXON = 0x31,
+    CC1101_STROBE_SCAL = 0x33,
+    CC1101_STROBE_SRX = 0x34,
+    CC1101_STROBE_STX = 0x35,
+    CC1101_STROBE_SIDLE = 0x36,
+    CC1101_STROBE_SFRX = 0x3A,
+    CC1101_STROBE_SFTX = 0x3B,
+
+    CC1101_STATUS_RSSI = 0x34,
+    CC1101_STATUS_MARCSTATE = 0x35,
+    CC1101_STATUS_RXBYTES = 0x3B,
+
+    CC1101_FIFO = 0x3F,
+};
