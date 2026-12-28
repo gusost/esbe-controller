@@ -81,11 +81,11 @@ sequenceDiagram
     R->>V: 81 08 08 4B 35 (the room is 23.59 °C)
     V-->>R: 01 FE 30 00 30 (received, closing, fully closed)
 
-    Note over R,V: When the set temperature is about to change
+    Note over R,V: The temperature dial starts turning
     R->>V: 80 09 FF FF 76 (what is the set temperature?)
     V-->>R: 01 09 07 8F 7F (it is 21.50 °C)
 
-    Note over R,V: When a new set temperature is confirmed
+    Note over R,V: The temperature dial is pressed
     R->>V: 81 09 08 CA B5 (set it to 25.00 °C)
     V-->>R: 01 FE 28 00 28 (received, opening, still fully closed)
 ```
@@ -93,8 +93,8 @@ sequenceDiagram
 | Sender | Data bytes | Meaning | When |
 |---|---|---|---|
 | Room unit | `81 08 vv vv cc` | The room temperature is … | Every 60 s |
-| Room unit | `80 09 FF FF 76` | What is the set temperature? | The set temperature is about to change |
-| Room unit | `81 09 vv vv cc` | The new set temperature is … | A new set temperature is confirmed |
+| Room unit | `80 09 FF FF 76` | What is the set temperature? | The temperature dial starts turning |
+| Room unit | `81 09 vv vv cc` | The new set temperature is … | The temperature dial is pressed |
 | Valve unit | `01 09 vv vv cc` | The set temperature is … | Answer to `80 09` |
 | Valve unit | `01 FE ss 00 cc` | Received, and what the valve is doing | Answer to `81 08` and `81 09` |
 
